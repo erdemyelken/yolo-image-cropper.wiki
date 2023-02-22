@@ -18,14 +18,18 @@ This script requires the following libraries to be installed:
 3. Place the input images in the input_folder.
 
 4. Run the script with the following command:
+
 'python image_cropper.py'
+
 The cropped images will be saved in the 'output_folder'.
 
 # Configuration
 You can configure the script by modifying the following variables:
 
 model_path: Path to the YOLOv5 model file.
+
 input_folder: Path to the folder containing input images.
+
 output_folder: Path to the folder where cropped images will be saved.
 
 # License
